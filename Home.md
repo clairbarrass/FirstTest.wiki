@@ -15,7 +15,7 @@ To see what these look like
 * we want
 * to see
 
-[Page 1](Page 1)
+[Page 1](Page-1)
 
 Page 2
 
