@@ -17,8 +17,8 @@ To see what these look like
 
 [Page 1](Page-1)
 
-Page 2
+[Page 2](Page-2)
 
-Page 2 - part c
+[Page 2 - part c](Page-2#Part-c)
 
 
